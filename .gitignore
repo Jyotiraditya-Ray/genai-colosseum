@@ -1,0 +1,59 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.*
+
+# Build output
+dist/
+build/
+out/
+coverage/
+.cache/
+.vite/
+public/build/
+/.parcel-cache/
+
+# Next/Vercel / Svelte / other frameworks
+.next/
+.vercel/
+.svelte-kit/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Misc
+*.tgz
+*.bak
+*.swp
+
+# Backend/frontend local node_modules (covered by node_modules/ but explicit paths are OK)
+/backend/node_modules/
+/frontend/node_modules/
+/uploads
